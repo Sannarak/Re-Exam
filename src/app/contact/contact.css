@@ -1,24 +1,78 @@
+/* Contact Section */
 .contact-section {
   max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  display: grid;
+  gap: 30px;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
 }
+
+/* Contact Card */
 .contact-card {
-  border-radius: 15px;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  border-radius: 18px;
+  padding: 25px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
 }
+
 .contact-card:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 12px 32px rgba(0,0,0,0.15);
 }
-.btn-submit {
-  background: linear-gradient(135deg, #28a745, #20c997);
-  border: none;
-  color: white;
-  font-weight: 600;
-  padding: 12px;
+
+/* Title inside card */
+.contact-card h3 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: #222;
+}
+
+/* Inputs */
+.contact-card input,
+.contact-card textarea {
+  width: 100%;
+  padding: 14px 16px;
+  margin-bottom: 15px;
   border-radius: 10px;
-  transition: 0.3s ease;
+  border: 1px solid #e1e1e1;
+  font-size: 1rem;
+  background: #fafafa;
+  transition: border 0.3s ease, box-shadow 0.3s ease;
 }
-.btn-submit:hover {
+
+.contact-card input:focus,
+.contact-card textarea:focus {
+  border: 1px solid #20c997;
+  box-shadow: 0 0 0 4px rgba(32, 201, 151, 0.2);
+  outline: none;
+}
+
+/* Submit Button */
+.btn-submit {
+  display: inline-block;
   background: linear-gradient(135deg, #20c997, #28a745);
-  transform: scale(1.02);
+  border: none;
+  color: #fff;
+  font-weight: 600;
+  padding: 14px 24px;
+  border-radius: 12px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 14px rgba(32, 201, 151, 0.25);
+}
+
+.btn-submit:hover {
+  background: linear-gradient(135deg, #28a745, #20c997);
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 10px 20px rgba(32, 201, 151, 0.35);
+}
+
+.btn-submit:focus {
+  outline: 3px solid rgba(32, 201, 151, 0.6);
+  outline-offset: 4px;
 }
