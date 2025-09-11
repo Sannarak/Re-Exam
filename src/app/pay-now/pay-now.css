@@ -1,32 +1,90 @@
+/* Checkout Container */
 .checkout-box {
-  border-radius: 15px;
+  border-radius: 16px;
   background: #fff;
+  padding: 24px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  max-width: 420px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
 }
 
+/* Section Title */
 .order-summary h2 {
-  font-size: 1.8rem;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 12px;
+  border-bottom: 2px solid #f2f2f2;
+  padding-bottom: 10px;
 }
 
+/* Order Item */
 .order-item {
-  transition: background 0.2s ease;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  font-size: 1rem;
+  color: #444;
+  transition: background 0.2s ease, padding 0.2s ease;
 }
+
 .order-item:hover {
   background: #f9f9f9;
   border-radius: 8px;
-  padding: 10px;
+  padding: 12px;
 }
 
+/* Item Label and Value */
+.order-item .label {
+  font-weight: 500;
+}
+
+.order-item .value {
+  font-weight: 600;
+  color: #20c997;
+}
+
+/* Payment Section */
 .payment-methods h4 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #333;
   border-bottom: 2px solid #eee;
   padding-bottom: 8px;
+  margin-bottom: 12px;
 }
 
+/* Payment Options */
+.payment-methods .option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 8px 0;
+  cursor: pointer;
+}
+
+.payment-methods .option input {
+  accent-color: #20c997;
+}
+
+/* Pay Button */
 #pay-now-btn {
   padding: 15px;
-  font-size: 1.2rem;
+  font-size: 1.1rem;
   border-radius: 10px;
-  transition: 0.3s;
-}
-#pay-now-btn:hover {
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
   background: #20c997;
+  color: #fff;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+#pay-now-btn:hover {
+  background: #17a085;
+  transform: translateY(-2px);
 }

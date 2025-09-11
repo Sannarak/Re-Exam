@@ -1,12 +1,12 @@
 <div class="container my-5">
-  <h2 class="text-center mb-5 fw-bold">🛍 My Cart</h2>
+  <h2 class="text-center mb-5 fw-bold"> My Cart</h2>
 
   <!-- Empty Cart -->
   @if (cardService.getCarditem().length == 0) {
     <div class="text-center py-5">
       <img src="https://cdn-icons-png.flaticon.com/512/2038/2038854.png" alt="Empty Cart" width="120" class="mb-3 opacity-75">
       <h4 class="text-muted">Your cart is empty</h4>
-      <button class="btn btn-primary mt-3" routerLink="/">⬅ Continue Shopping</button>
+      <button class="btn btn-primary mt-3" routerLink="/">Continue Shopping</button>
     </div>
   }
 

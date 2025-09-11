@@ -1,49 +1,63 @@
-/* Cart Card */
+/* Cart Card - Horizontal Layout */
 .cart-card {
-  border-radius: 16px;
-  overflow: hidden;
-  background: #fff;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
-  transition: transform 0.25s ease, box-shadow 0.25s ease;
-  padding: 18px;
   display: flex;
-  flex-direction: column;
-  gap: 14px;
+  align-items: center;
+  gap: 16px;
+  padding: 16px;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
 .cart-card:hover {
-  transform: translateY(-6px);
-  box-shadow: 0 10px 24px rgba(0,0,0,0.15);
+  transform: scale(1.02);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
 }
 
 /* Image */
 .cart-card img {
-  width: 100%;
-  height: 200px;
-  object-fit: cover;
+  width: 110px;
+  height: 110px;
   border-radius: 12px;
-  background: #f7f7f7;
+  object-fit: cover;
+  flex-shrink: 0;
+  background: #f9f9f9;
+}
+
+/* Content Section */
+.cart-card .content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
 }
 
 /* Product Title */
 .cart-card h4 {
-  font-size: 1.05rem;
+  font-size: 1rem;
   font-weight: 600;
   margin: 0;
   color: #222;
-  line-height: 1.4;
 }
 
 /* Category */
 .cart-card .category {
-  font-size: 0.9rem;
-  color: #777;
-  margin-bottom: 6px;
+  font-size: 0.85rem;
+  color: #666;
+}
+
+/* Price and Quantity in Row */
+.cart-card .info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
 }
 
 /* Price */
 .cart-card .price {
-  font-size: 1.15rem;
+  font-size: 1.05rem;
   font-weight: 700;
   color: #20c997;
 }
@@ -52,18 +66,17 @@
 .cart-card .quantity-control {
   display: flex;
   align-items: center;
-  gap: 10px;
-  margin: 10px 0;
+  gap: 8px;
 }
 
 .cart-card .quantity-control button {
-  width: 32px;
-  height: 32px;
-  border-radius: 8px;
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
   border: 1px solid #ddd;
   background: #fff;
   cursor: pointer;
-  font-size: 1.1rem;
+  font-size: 1rem;
   font-weight: 600;
   transition: all 0.2s ease;
 }
@@ -75,35 +88,31 @@
 }
 
 .cart-card .quantity-control span {
-  font-size: 1rem;
+  font-size: 0.95rem;
   font-weight: 500;
+  min-width: 22px;
+  text-align: center;
 }
 
-/* Total Price */
-.cart-card .total {
-  font-size: 1.1rem;
-  font-weight: 700;
-  margin-top: auto;
-}
-
-/* Actions (like delete) */
+/* Actions (Delete Button) */
 .cart-card .actions {
   display: flex;
-  justify-content: flex-end;
-  margin-top: 10px;
+  flex-direction: column;
+  gap: 6px;
 }
 
 .cart-card .delete-btn {
   border: none;
-  background: #f8d7da;
-  color: #c82333;
+  background: #ffecec;
+  color: #d9534f;
   border-radius: 8px;
   padding: 6px 10px;
   cursor: pointer;
+  font-size: 0.8rem;
   transition: all 0.2s ease;
 }
 
 .cart-card .delete-btn:hover {
-  background: #c82333;
+  background: #d9534f;
   color: #fff;
 }

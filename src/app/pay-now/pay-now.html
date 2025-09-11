@@ -4,7 +4,7 @@
 
       <!-- Order Summary -->
       <div class="order-summary mb-5">
-        <h2 class="text-center mb-4 fw-bold">🛒 Order Summary</h2>
+        <h2 class="text-center mb-4 fw-bold"> Order Summary</h2>
 
         @for (item of cardService.getCarditem(); track item.id) {
           <div *ngIf="item.is_select" class="order-item border-bottom pb-3 mb-3">
